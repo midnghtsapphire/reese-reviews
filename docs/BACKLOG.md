@@ -1,7 +1,7 @@
 # Product Backlog — Reese Reviews
 
 **Repository:** `midnghtsapphire/reese-reviews`
-**Last Updated:** August 8, 2026
+**Last Updated:** December 11, 2026
 **Standard:** revvel-standards/MASTER_APP_TEMPLATE.md
 
 ---
@@ -113,6 +113,7 @@ This is the **single source of truth** for all outstanding work on Reese Reviews
 
 | Date Added | Requested By | Title | Description | Priority Guess |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | Issue #103 | npm majors + Trivy MEDIUMs | vitest 5.1.2, vite 8.4.2, zod 4.6.7, react-router-dom 7.18.7, pytest 9.2.0, python-dotenv 1.2.4. Typecheck, 275 tests, lint, and build pass. Python tests pass, including python-multipart 0.0.34. Status: In Review on `cursor/issue-103-npm-majors-trivy-mediums-c3b3` into `daily/2026-11-19`. | 🔴 Critical |
 | 2026-11-19 | Audrey / WR revvel-standards#18494 | Adopt github-free-toolkit PR hygiene check in CircleCI | Advisory `pr-hygiene-check` job in `.circleci/toolkit.yml` (PR #98). Finds the PR number from CIRCLE_PULL_REQUEST, the pipeline value, or the commit lookup; never fails the build. Status: In Review. | 🟡 Medium |
 | 2026-08-08 | Issue #69 | /dragnet fix lint-and-test (10890) | Misrouted CircleCI link to revvel-standards; fixed local deploy.yml corruption, secret redaction, dep audits, hook lint warnings. See RR-508. | 🔴 Critical |
 | 2026-04-05 | Issue #issue | Compliance + documentation upgrade | Full analysis, backlog, rollout plan, agent guide | 🔴 Critical |
@@ -157,3 +158,4 @@ This is the **single source of truth** for all outstanding work on Reese Reviews
 | S2M-005 | Fix .github/copilot-setup-steps.yml to fix WR auto-process failures | 2026-05-21 | `feat: s2m-revvel-standards-and-docs` |
 | S2M-006 | Fix vineReviewStore tests using expired deadline dates (2026-05-15 → 2099-12-31) | 2026-05-21 | `fix: vineReviewStore test deadline dates` |
 | RR-508 | Fix corrupted deploy.yml + redact DO app secrets (Issue #69) | 2026-08-08 | PR #70 |
+| #103 | npm majors (vitest/vite/zod) + Trivy MEDIUMs (react-router, pytest, python-dotenv) | 2026-12-11 | `cursor/issue-103-npm-majors-trivy-mediums-c3b3` |
