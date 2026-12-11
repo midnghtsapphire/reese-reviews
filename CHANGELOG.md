@@ -13,6 +13,7 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **Python pins (issue #103):** `python-dotenv` 1.0.1 to 1.2.4 (Trivy MEDIUM; fixed release is >=1.2.2). `pytest` 8.2.0 to 9.2.0 in the root requirements and 8.3.4 to 9.2.0 in `tools/amazon-rules` (Trivy MEDIUM; fix is 9.x). `tools/review-image` `pytest>=8.0.0` to `pytest>=9.2.0` so the range no longer includes vulnerable 8.x. Old pins are commented, not deleted. `python-multipart>=0.0.30` from #102 resolves to 0.0.34 and the Python tests pass. `pytest-asyncio` 1.5.0, `pytest-httpx` 0.36.2, and `httpx` 0.28.1 are the versions those plugins require for pytest 9.
 
 ### Changed
+- **Review Desk CircleCI image (issue #103):** `review-desk-frontend` uses `cimg/node:22.21`, the same image as `lint-typecheck-test-build`. Node 20.18's npm did not install Vite 8's rolldown native binding, so `npx vitest run` died at startup. The old image line is commented out. `.github/workflows` was not edited.
 - Vite 8 config: `vite.config.ts` and `vitest.config.ts` resolve the `@` alias with `import.meta.dirname` (`__dirname` is unsupported by Vite's native config loader).
 - `src/pages/FAQ.tsx`: dropped the duplicate `getFAQs` import. Vite 8's Rolldown build rejects the redeclaration; the `searchFAQs` import is unchanged.
 
