@@ -3,6 +3,15 @@
 Work log per revvel-standards `WRITE_AS_YOU_GO_STANDARD.md`. Append-only. Newest first.
 This file was created on 2026-11-19. No earlier entry exists.
 
+## 2026-12-11 12:55 America/Denver — Cursor cloud agent — follow-up because PR #105 merged without the Node image fix
+
+- **Actor:** Cursor cloud agent
+- **Requested by:** merge of PR #105 by midnghtsapphire at 2026-12-11 19:47 UTC. Merge commit `f6272d83f46273f2ffb5e7688a60f64859208bf6` contains `4735bb9` only.
+- **Role:** executed
+- **Files:** `docs/BACKLOG.md` (inbox row marked Done); `CHANGELOG.md` (Node floor sentence added); this ledger entry. The image change itself is the cherry-picked commit above this entry.
+- **What was done:** `d3db9c3` was not an ancestor of `daily/2026-11-19` after the merge. Cherry-picked it onto a new branch from that daily tip (the image change is the parent commit of this note). Inbox no longer says In Review. The completed-archive row stays, because the dependency work is merged.
+- **Commits / PRs:** follow-up PR into `daily/2026-11-19`. Not merged by this agent.
+
 ## 2026-12-11 12:50 America/Denver — Cursor cloud agent — Review Desk CI image for Vite 8 (issue #103)
 
 - **Actor:** Cursor cloud agent
