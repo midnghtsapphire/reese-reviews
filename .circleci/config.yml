@@ -192,7 +192,8 @@ jobs:
 
   review-desk-frontend:
     docker:
-      - image: cimg/node:20.18
+      # - image: cimg/node:20.18  # superseded, issue #103: Node 20.18's npm does not install Vite 8's rolldown native binding (job 0522776b). Same image as lint-typecheck-test-build, which already passed vitest.
+      - image: cimg/node:22.21
     resource_class: medium
     steps:
       - checkout

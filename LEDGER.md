@@ -3,6 +3,25 @@
 Work log per revvel-standards `WRITE_AS_YOU_GO_STANDARD.md`. Append-only. Newest first.
 This file was created on 2026-11-19. No earlier entry exists.
 
+## 2026-12-11 12:55 America/Denver — Cursor cloud agent — follow-up because PR #105 merged without the Node image fix
+
+- **Actor:** Cursor cloud agent
+- **Requested by:** merge of PR #105 by midnghtsapphire at 2026-12-11 19:47 UTC. Merge commit `f6272d83f46273f2ffb5e7688a60f64859208bf6` contains `4735bb9` only.
+- **Role:** executed
+- **Files:** `docs/BACKLOG.md` (inbox row marked Done); `CHANGELOG.md` (Node floor sentence added); this ledger entry. The image change itself is the cherry-picked commit above this entry.
+- **What was done:** `d3db9c3` was not an ancestor of `daily/2026-11-19` after the merge. Cherry-picked it onto a new branch from that daily tip (the image change is the parent commit of this note). Inbox no longer says In Review. The completed-archive row stays, because the dependency work is merged.
+- **Commits / PRs:** follow-up PR into `daily/2026-11-19`. Not merged by this agent.
+
+## 2026-12-11 12:50 America/Denver — Cursor cloud agent — Review Desk CI image for Vite 8 (issue #103)
+
+- **Actor:** Cursor cloud agent
+- **Requested by:** CircleCI job `review-desk-frontend` on the push pipeline for `4735bb9` (run `14e83025-03e5-44da-84d6-a05fe8e96bcf`, job `0522776b-8437-4be9-a209-460ab0b00ec0`).
+- **Role:** executed
+- **Files:** `.circleci/config.yml`; `CHANGELOG.md`; `LEDGER.md`. No `.github/workflows` file was edited.
+- **What was done:** `review-desk-frontend` now uses `cimg/node:22.21`. The `cimg/node:20.18` line is commented out, not deleted. Vitest 5 / Vite 8 failed at startup with `Cannot find module '@rolldown/binding-wasm32-wasi'` after npm's optional-dependency bug on that image. The `ci` workflow on the same commit, which uses `cimg/node:22.21`, succeeded (lint, typecheck, test, build, trivy). `docker-build` succeeded too.
+- **Sources:** MEASURED: `get_run_failure_report` for run `14e83025-03e5-44da-84d6-a05fe8e96bcf`. The failed step is "Vitest for Review Desk", exit 1, before any test ran.
+- **Commits / PRs:** PR #105.
+
 ## 2026-12-11 12:45 America/Denver — Cursor cloud agent — npm majors and Trivy MEDIUMs (issue #103)
 
 - **Actor:** Cursor cloud agent
